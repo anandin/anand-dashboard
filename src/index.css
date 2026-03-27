@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&display=swap');
+
+@layer base {
+  * { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  ::-webkit-scrollbar { width: 0; }
+  html { scroll-behavior: smooth; }
+}
+
+@layer utilities {
+  .font-light { font-weight: 300; }
+  .tracking-wide { letter-spacing: 0.03em; }
+}
